@@ -1,0 +1,1609 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>女性成长视频_女性自我成长与生活记录_女性心理与健康科普</title>
+<meta name="description" content="她叙视频官方网站，专注女性成长、心理与生活记录的高品质视频内容平台，汇聚专业创作者与真实故事，打造值得信赖的内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e35d7a'/%3E%3Cpath d='M20 40c4-14 8-20 12-20s8 6 12 20' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='44' r='3.5' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --pink:#e35d7a;
+  --pink-deep:#b8435e;
+  --pink-soft:#fdeef2;
+  --lav:#8a76c9;
+  --lav-soft:#f2eefb;
+  --ink:#2b2530;
+  --ink-2:#5c5361;
+  --ink-3:#8e8693;
+  --line:#ece5ec;
+  --bg:#fbf8fa;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 28px rgba(92,58,80,.08);
+  --shadow-hover:0 16px 40px rgba(92,58,80,.16);
+  --header-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+section{scroll-margin-top:calc(var(--header-h) + 52px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.18em;color:var(--pink-deep);
+  font-weight:600;text-transform:uppercase;margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--pink);border-radius:2px}
+h2{font-size:clamp(24px,3.2vw,34px);line-height:1.3;letter-spacing:-.01em;font-weight:800}
+h3{font-size:19px;line-height:1.45;font-weight:700}
+p{color:var(--ink-2)}
+.muted{color:var(--ink-3);font-size:13.5px}
+
+/* ============ 公告条 + 页头 吸顶 ============ */
+.stick{
+  position:sticky;top:0;z-index:120;
+}
+.announce{
+  background:linear-gradient(90deg,var(--pink-deep),var(--pink) 55%,#c9618a);
+  color:#fff;font-size:13.5px;
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:12px;
+  min-height:38px;padding-top:6px;padding-bottom:6px;
+}
+.announce .tag{
+  flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.1em;
+  border:1px solid rgba(255,255,255,.7);padding:1px 7px;border-radius:20px;
+}
+.announce .txt{
+  flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  color:#fff;
+}
+.announce .txt b{font-weight:700}
+.announce .go{
+  flex:0 0 auto;font-size:12.5px;text-decoration:underline;text-underline-offset:3px;
+  color:#fff;opacity:.92;
+}
+header.navbar{
+  background:rgba(251,248,250,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;align-items:center;gap:18px;
+  height:var(--header-h);
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand .mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--pink),var(--lav));
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px;
+  box-shadow:0 4px 12px rgba(227,93,122,.35);
+}
+.brand .name{font-weight:800;font-size:17px;letter-spacing:.02em}
+.brand .name small{display:block;font-size:9.5px;letter-spacing:.24em;color:var(--ink-3);font-weight:600}
+nav.links{display:flex;align-items:center;gap:2px;flex:1 1 auto}
+nav.links a{
+  font-size:14px;color:var(--ink-2);padding:8px 11px;border-radius:9px;
+  transition:.18s;white-space:nowrap;
+}
+nav.links a:hover{background:var(--pink-soft);color:var(--pink-deep)}
+.nav-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:#fff;border:1px solid var(--line);border-radius:11px;
+  padding:6px 10px;width:210px;transition:.2s;
+}
+.search:focus-within{border-color:var(--pink);box-shadow:0 0 0 3px rgba(227,93,122,.12);width:250px}
+.search input{border:none;outline:none;background:none;font-size:13.5px;width:100%;color:var(--ink)}
+.search svg{flex:0 0 auto;color:var(--ink-3)}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:9px 18px;border-radius:11px;font-size:14px;font-weight:600;
+  transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--pink);color:#fff;box-shadow:0 6px 16px rgba(227,93,122,.32)}
+.btn-primary:hover{background:var(--pink-deep);transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--ink-2);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--pink);color:var(--pink-deep)}
+.burger{display:none;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;place-items:center}
+.burger span{display:block;width:17px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:17px;height:2px;background:var(--ink);border-radius:2px}
+.burger span::before{top:-5px}
+.burger span::after{top:5px}
+
+/* 搜索反馈条 */
+.search-feedback{
+  display:none;background:var(--lav-soft);border-bottom:1px solid var(--line);
+  font-size:13.5px;color:var(--lav);
+}
+.search-feedback.show{display:block}
+.search-feedback .wrap{padding:8px 22px}
+
+/* ============ HERO ============ */
+.hero{padding:52px 0 46px;position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;right:-160px;top:-120px;width:460px;height:460px;
+  background:radial-gradient(circle,rgba(227,93,122,.16),transparent 68%);
+  border-radius:50%;z-index:0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:5fr 5fr;gap:44px;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(31px,4.6vw,48px);line-height:1.22;letter-spacing:-.02em;
+  font-weight:900;margin-bottom:18px;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(227,93,122,.28) 62%);
+  padding:0 2px;
+}
+.hero .lead{font-size:16.5px;color:var(--ink-2);max-width:46ch;margin-bottom:22px}
+.hero-sub{font-size:14px;color:var(--ink-3);margin-bottom:20px;max-width:50ch}
+.hero-stats{
+  display:flex;gap:26px;flex-wrap:wrap;
+  padding:18px 0 22px;border-top:1px dashed var(--line);margin-bottom:22px;
+}
+.hero-stats .st b{display:block;font-size:25px;font-weight:800;color:var(--pink-deep);line-height:1.2;letter-spacing:-.02em}
+.hero-stats .st span{font-size:12.5px;color:var(--ink-3)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual .main-img{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow-hover);
+  background:#fff;border:1px solid var(--line);
+}
+.hero-visual .main-img img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-visual .float-card{
+  position:absolute;left:-22px;bottom:26px;
+  background:#fff;border-radius:16px;padding:13px 16px;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  max-width:250px;
+}
+.hero-visual .float-card .fc-top{display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.hero-visual .float-card .fc-top .dot{width:9px;height:9px;border-radius:50%;background:#3fbf8f}
+.hero-visual .float-card .fc-top b{font-size:13px}
+.hero-visual .float-card p{font-size:12px;color:var(--ink-3);line-height:1.55}
+.hero-visual .badge-live{
+  position:absolute;right:18px;top:18px;
+  background:rgba(43,37,48,.78);color:#fff;font-size:12px;font-weight:600;
+  padding:5px 12px;border-radius:20px;backdrop-filter:blur(6px);
+  display:flex;align-items:center;gap:6px;
+}
+.hero-visual .badge-live i{width:7px;height:7px;border-radius:50%;background:#ff5d7a;display:block;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ============ 通用section ============ */
+.sec{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head .sh-left{max-width:640px}
+.sec-head p{font-size:14.5px;margin-top:8px}
+
+/* 视频区：一幅重点 + 文字列表 */
+.video-feature{
+  display:grid;grid-template-columns:1.15fr 1fr;gap:30px;margin-bottom:34px;
+  align-items:start;
+}
+.vf-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:.24s;
+}
+.vf-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.vf-thumb{position:relative;overflow:hidden}
+.vf-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:.4s}
+.vf-card:hover .vf-thumb img{transform:scale(1.04)}
+.play-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(43,37,48,.72);color:#fff;font-size:12px;
+  padding:5px 11px;border-radius:20px;display:flex;align-items:center;gap:6px;
+  backdrop-filter:blur(4px);
+}
+.play-badge svg{width:11px;height:11px}
+.vf-body{padding:18px 20px 20px}
+.vf-body h3{font-size:19px;margin-bottom:8px}
+.vf-body .desc{font-size:13.8px;line-height:1.7;margin-bottom:12px}
+.tag-row{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.tag{
+  font-size:11.5px;color:var(--pink-deep);background:var(--pink-soft);
+  padding:3px 9px;border-radius:20px;font-weight:600;
+}
+.tag.lav{color:var(--lav);background:var(--lav-soft)}
+.meta-row{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  font-size:12.5px;color:var(--ink-3);
+  padding-top:12px;border-top:1px solid var(--line);
+}
+.meta-row .author{color:var(--ink-2);font-weight:600}
+.actions{display:flex;gap:8px;margin-left:auto}
+.act{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:12.5px;color:var(--ink-3);
+  padding:5px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;
+  transition:.18s;
+}
+.act:hover{border-color:var(--pink);color:var(--pink-deep)}
+.act.on{background:var(--pink-soft);border-color:rgba(227,93,122,.4);color:var(--pink-deep)}
+.act svg{width:13px;height:13px}
+.act.on svg{fill:var(--pink);stroke:var(--pink)}
+
+.video-list{display:flex;flex-direction:column;gap:0}
+.vl-item{
+  display:flex;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line);
+  transition:.2s;
+}
+.vl-item:first-child{padding-top:0}
+.vl-item:hover{background:rgba(253,238,242,.45)}
+.vl-num{
+  flex:0 0 auto;font-size:20px;font-weight:800;color:var(--pink);
+  width:34px;line-height:1.3;letter-spacing:-.03em;font-variant-numeric:tabular-nums;
+}
+.vl-content{flex:1 1 auto;min-width:0}
+.vl-content h3{font-size:15.5px;margin-bottom:5px;line-height:1.45}
+.vl-content .excerpt{font-size:13px;color:var(--ink-3);line-height:1.65;margin-bottom:7px}
+.vl-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.vl-meta .minibtn{
+  padding:3px 9px;border-radius:7px;border:1px solid var(--line);background:#fff;
+  font-size:11.5px;color:var(--ink-2);transition:.18s;
+}
+.vl-meta .minibtn:hover{border-color:var(--pink);color:var(--pink-deep)}
+.vl-meta .minibtn.on{background:var(--pink-soft);color:var(--pink-deep);border-color:rgba(227,93,122,.4)}
+
+/* 二级网格卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.24s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.card .cb{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.card .cb h3{font-size:17px;margin-bottom:8px;line-height:1.45}
+.card .cb .excerpt{font-size:13.6px;line-height:1.7;margin-bottom:12px;flex:1}
+.card .cb .bottom{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-3)}
+
+/* 专题 */
+.topic-band{
+  background:linear-gradient(160deg,var(--lav-soft),var(--pink-soft) 90%);
+  border-radius:26px;padding:36px 34px;border:1px solid var(--line);
+}
+.topic-band .tb-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.topic-band h2{color:var(--ink)}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic-card{
+  background:#fff;border-radius:16px;padding:20px;border:1px solid rgba(255,255,255,.7);
+  box-shadow:0 4px 16px rgba(92,58,80,.06);transition:.22s;
+}
+.topic-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.topic-card .tc-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.topic-card h3{font-size:16.5px}
+.status{
+  font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;
+}
+.status.live{background:#e6f7ef;color:#1f9a6c}
+.status.soon{background:#fff3e0;color:#c07d18}
+.status.done{background:#eef0f5;color:#6b7185}
+.topic-card .tc-desc{font-size:13px;line-height:1.65;margin-bottom:12px}
+.topic-card .tc-list{display:flex;flex-direction:column;gap:7px}
+.topic-card .tc-list li{
+  font-size:12.8px;color:var(--ink-2);padding-left:14px;position:relative;line-height:1.55;
+}
+.topic-card .tc-list li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--pink)}
+
+/* 作者矩阵：双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);display:flex;gap:16px;transition:.22s;
+}
+.author-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.author-card .avatar{
+  flex:0 0 auto;width:60px;height:60px;border-radius:50%;
+  display:grid;place-items:center;font-weight:800;font-size:21px;color:#fff;
+}
+.author-card .ac-body{flex:1 1 auto;min-width:0}
+.author-card .ac-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.author-card .ac-top h3{font-size:16.5px}
+.verified{
+  font-size:10.5px;font-weight:700;color:#fff;background:var(--lav);
+  padding:1px 7px;border-radius:20px;
+}
+.author-card .field{font-size:12.5px;color:var(--pink-deep);font-weight:600;margin-bottom:7px}
+.author-card .bio{font-size:13.2px;line-height:1.7;color:var(--ink-2);margin-bottom:10px}
+.author-card .nums{display:flex;gap:16px;font-size:12px;color:var(--ink-3)}
+.author-card .nums b{color:var(--ink);font-weight:700}
+.author-more{
+  margin-top:4px;font-size:12.5px;color:var(--lav);font-weight:600;
+  display:inline-flex;align-items:center;gap:4px;
+}
+.author-more:hover{color:var(--pink-deep)}
+
+/* 评论：双列短评 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{
+  background:var(--card);border:1px solid var(--line);border-radius:15px;
+  padding:17px 19px;box-shadow:0 4px 14px rgba(92,58,80,.05);
+  transition:.2s;
+}
+.cmt:hover{box-shadow:var(--shadow)}
+.cmt .cm-top{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.cmt .cm-av{
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-size:13px;font-weight:700;flex:0 0 auto;
+}
+.cmt .cm-name{font-size:13.5px;font-weight:600}
+.cmt .cm-time{font-size:11.5px;color:var(--ink-3)}
+.cmt .cm-stars{margin-left:auto;font-size:11px;color:#e6a23c;letter-spacing:1px}
+.cmt p{font-size:13.6px;line-height:1.7}
+.cmt .cm-foot{display:flex;gap:12px;margin-top:10px;font-size:12px;color:var(--ink-3)}
+.cmt .cm-foot button:hover{color:var(--pink-deep)}
+.rating-summary{
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+  background:linear-gradient(120deg,#fff,var(--pink-soft));
+  border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-bottom:26px;
+}
+.rating-summary .big{font-size:44px;font-weight:900;color:var(--pink-deep);line-height:1;letter-spacing:-.03em}
+.rating-summary .rs-meta{font-size:13px;color:var(--ink-2)}
+.rating-summary .rs-meta .stars{color:#e6a23c;font-size:14px;letter-spacing:2px;display:block;margin-bottom:3px}
+.rating-summary .rs-bars{flex:1 1 260px;display:flex;flex-direction:column;gap:6px;min-width:180px}
+.rs-bar{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--ink-3)}
+.rs-bar .track{flex:1;height:6px;background:#f0e8ee;border-radius:6px;overflow:hidden}
+.rs-bar .fill{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--pink),var(--lav))}
+
+/* 榜单/企业动态混合 */
+.dual-col{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:start}
+.rank-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 22px;box-shadow:var(--shadow)}
+.rank-item{
+  display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);
+}
+.rank-item:last-child{border-bottom:none}
+.rank-item .rk{
+  flex:0 0 auto;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;
+  font-size:13px;font-weight:800;background:var(--lav-soft);color:var(--lav);
+  font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rk{background:var(--pink);color:#fff}
+.rank-item:nth-child(2) .rk{background:var(--pink-deep);color:#fff}
+.rank-item:nth-child(3) .rk{background:#e8a4b6;color:#fff}
+.rank-item .rk-body{flex:1;min-width:0}
+.rank-item .rk-body h3{font-size:14.6px;font-weight:600;line-height:1.4;margin-bottom:2px}
+.rank-item .rk-body span{font-size:12px;color:var(--ink-3)}
+.rank-item .rk-trend{font-size:11.5px;font-weight:700;color:#1f9a6c;flex:0 0 auto}
+.rank-item .rk-trend.down{color:#c9536d}
+
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{display:flex;gap:14px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item .date{
+  flex:0 0 auto;width:52px;text-align:center;
+}
+.news-item .date b{display:block;font-size:19px;font-weight:800;color:var(--ink);line-height:1.1}
+.news-item .date span{font-size:11px;color:var(--ink-3)}
+.news-item .n-body{flex:1}
+.news-item .n-body h3{font-size:14.8px;font-weight:600;margin-bottom:3px;line-height:1.45}
+.news-item .n-body p{font-size:12.8px;color:var(--ink-3);line-height:1.6}
+.news-corner{font-size:12.5px;margin-top:14px}
+.news-corner a{color:var(--lav);font-weight:600}
+.news-corner a:hover{color:var(--pink-deep)}
+
+/* 图文索引 */
+.index-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.index-item{
+  display:grid;grid-template-columns:170px 1fr;gap:22px;padding:22px 0;
+  border-bottom:1px solid var(--line);transition:.2s;
+}
+.index-item:hover .idx-thumb img{transform:scale(1.05)}
+.idx-thumb{border-radius:13px;overflow:hidden;border:1px solid var(--line)}
+.idx-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:.35s}
+.idx-body h3{font-size:17px;margin-bottom:6px;line-height:1.45}
+.idx-body p{font-size:13.6px;line-height:1.7;margin-bottom:9px}
+.idx-tags{display:flex;gap:7px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+
+/* 关键词解析 深度 */
+.deep{background:linear-gradient(180deg,#fff,var(--lav-soft) 160%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.deep-grid{display:grid;grid-template-columns:0.9fr 1.5fr;gap:44px;align-items:start}
+.deep-aside{position:sticky;top:calc(var(--header-h) + 70px)}
+.deep-aside h2{margin-bottom:14px}
+.deep-aside .desc{font-size:14px;line-height:1.8;color:var(--ink-2);margin-bottom:16px}
+.deep-aside .quickpoints{display:flex;flex-direction:column;gap:9px;margin-top:6px}
+.deep-aside .quickpoints li{
+  font-size:13px;color:var(--ink-2);display:flex;gap:8px;align-items:flex-start;line-height:1.6;
+}
+.deep-aside .quickpoints li::before{
+  content:"✓";color:var(--pink);font-weight:800;flex:0 0 auto;
+}
+.deep-text h3{margin:24px 0 9px;font-size:18.5px;padding-left:13px;border-left:3px solid var(--pink);line-height:1.4}
+.deep-text h3:first-child{margin-top:0}
+.deep-text p{font-size:14.6px;line-height:1.85;margin-bottom:10px;color:var(--ink-2)}
+
+/* FAQ */
+.faq-wrap{max-width:880px;margin:0 auto}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:12px;overflow:hidden;transition:.2s;
+}
+details.faq[open]{border-color:rgba(227,93,122,.4);box-shadow:var(--shadow)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:16px 20px;font-weight:600;font-size:15px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;color:var(--ink);
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary .plus{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--pink-soft);
+  color:var(--pink-deep);display:grid;place-items:center;font-weight:700;font-size:15px;transition:.2s;
+}
+details.faq[open] summary .plus{transform:rotate(45deg);background:var(--pink);color:#fff}
+details.faq .ans{padding:0 20px 18px;font-size:13.8px;line-height:1.8;color:var(--ink-2)}
+
+/* 合作墙 */
+.partner-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:13px;
+  padding:16px 8px;text-align:center;transition:.2s;
+}
+.partner:hover{border-color:rgba(227,93,122,.4);transform:translateY(-2px)}
+.partner .p-mark{
+  width:34px;height:34px;border-radius:10px;margin:0 auto 8px;
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px;
+}
+.partner span{font-size:11.8px;color:var(--ink-2);font-weight:600;display:block;line-height:1.35}
+
+/* CTA strip */
+.cta-strip{
+  background:linear-gradient(120deg,var(--ink),#453a4e);
+  border-radius:26px;padding:38px 36px;color:#fff;
+  display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;
+}
+.cta-strip h2{color:#fff;font-size:clamp(21px,2.6vw,28px);margin-bottom:8px}
+.cta-strip p{color:rgba(255,255,255,.72);font-size:14px;max-width:56ch}
+.cta-strip .btn-primary{background:var(--pink)}
+.cta-strip .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.cta-strip .btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* Footer */
+footer{
+  border-top:1px solid var(--line);background:#fff;margin-top:56px;
+  padding:50px 0 30px;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;margin-bottom:34px}
+.foot-brand .brand{margin-bottom:14px}
+.foot-brand p{font-size:13.2px;line-height:1.8;max-width:34ch;margin-bottom:12px}
+.foot-brand .foot-note{font-size:12px;color:var(--ink-3);line-height:1.7}
+.foot-col h4{font-size:13px;font-weight:700;margin-bottom:13px;letter-spacing:.06em;color:var(--ink)}
+.foot-col a{display:block;font-size:13px;color:var(--ink-2);padding:4px 0;transition:.16s}
+.foot-col a:hover{color:var(--pink-deep);padding-left:3px}
+.foot-bottom{
+  border-top:1px solid var(--line);padding-top:20px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:var(--ink-3);
+}
+.foot-bottom .fb-links{display:flex;gap:16px;flex-wrap:wrap}
+.foot-bottom a:hover{color:var(--pink-deep)}
+
+/* toast + backtop */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;font-size:13.5px;font-weight:500;
+  padding:10px 22px;border-radius:30px;opacity:0;pointer-events:none;
+  transition:.3s;z-index:300;box-shadow:0 12px 30px rgba(43,37,48,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:24px;bottom:28px;z-index:200;
+  width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:grid;place-items:center;color:var(--ink-2);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;
+}
+#backtop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#backtop:hover{color:var(--pink-deep);border-color:var(--pink)}
+
+/* modal 通用 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,37,48,.5);backdrop-filter:blur(3px);
+  z-index:400;display:none;place-items:center;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:440px;width:100%;
+  padding:26px;box-shadow:0 30px 70px rgba(43,37,48,.3);
+  animation:up .26s ease;
+  max-height:88vh;overflow:auto;
+}
+@keyframes up{from{transform:translateY(16px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal h3{font-size:18px;margin-bottom:6px}
+.modal .m-sub{font-size:13px;color:var(--ink-3);margin-bottom:16px}
+.modal label{display:block;font-size:12.8px;font-weight:600;margin-bottom:5px;color:var(--ink-2)}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-family:inherit;font-size:13.5px;color:var(--ink);outline:none;resize:vertical;
+  margin-bottom:13px;background:#fdfbfc;
+}
+.modal textarea:focus,.modal input[type=text]:focus{border-color:var(--pink);box-shadow:0 0 0 3px rgba(227,93,122,.1)}
+.modal .m-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+.share-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.share-item{
+  border:1px solid var(--line);border-radius:12px;padding:12px 4px;text-align:center;
+  font-size:11.5px;color:var(--ink-2);transition:.18s;
+}
+.share-item:hover{border-color:var(--pink);color:var(--pink-deep);background:var(--pink-soft)}
+.share-item .si{width:32px;height:32px;border-radius:50%;margin:0 auto 6px;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:700}
+.copy-row{display:flex;gap:8px}
+.copy-row input{flex:1;margin-bottom:0}
+.copy-row button{flex:0 0 auto}
+
+/* 响应式 */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-visual .float-card{left:12px;bottom:-14px}
+  .video-feature{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr 1fr}
+  .dual-col{grid-template-columns:1fr}
+  .deep-grid{grid-template-columns:1fr;gap:26px}
+  .deep-aside{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .partner-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:820px){
+  nav.links{
+    position:absolute;top:calc(var(--header-h));left:0;right:0;
+    background:rgba(251,248,250,.98);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:8px 16px 14px;
+    display:none;
+  }
+  nav.links.open{display:flex}
+  nav.links a{padding:11px 6px;border-bottom:1px solid var(--line);font-size:14.5px}
+  .burger{display:grid}
+  .search{width:150px}
+  .search:focus-within{width:180px}
+  .card-grid,.author-grid,.comment-grid{grid-template-columns:1fr}
+  .index-item{grid-template-columns:120px 1fr;gap:14px}
+}
+@media (max-width:600px){
+  .sec{padding:40px 0}
+  .hero{padding:32px 0 34px}
+  .hero-stats{gap:18px}
+  .hero-stats .st b{font-size:21px}
+  .topic-grid{grid-template-columns:1fr}
+  .topic-band{padding:24px 18px}
+  .partner-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-strip{padding:26px 20px}
+  .index-item{grid-template-columns:1fr}
+  .idx-thumb img{aspect-ratio:16/9}
+  .announce .go{display:none}
+  .announce .txt{font-size:12.5px}
+  .search{display:none}
+  #backtop{right:14px;bottom:18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ========== S1 公告条 + 页头（吸顶） ========== -->
+<div class="stick">
+  <div class="announce" role="region" aria-label="最新公告">
+    <div class="wrap">
+      <span class="tag">官方</span>
+      <span class="txt"><b>12月「她叙·冬日成长季」专题上线</b>：新增 46 条女性心理与生活记录精品内容，年度创作者招募报名同步开启。</span>
+      <a href="#topics" class="go">查看专题 →</a>
+    </div>
+  </div>
+  <header class="navbar">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" aria-label="她叙视频 首页">
+        <span class="mark" aria-hidden="true">她</span>
+        <span class="name">她叙视频<small>HERSTORY VIDEO</small></span>
+      </a>
+      <nav class="links" id="navLinks" aria-label="主导航">
+        <a href="#videos">视频精选</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#deep">关键词解析</a>
+        <a href="#comments">社区口碑</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="search" role="search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" placeholder="搜索视频 / 创作者" aria-label="搜索视频或创作者">
+        </div>
+        <button class="btn btn-primary" id="submitBtn" type="button">投稿</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="search-feedback" id="searchFeedback"><div class="wrap" id="searchFeedbackText"></div></div>
+</div>
+
+<!-- ========== S2 品牌首屏 ========== -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">女性成长视频 · 官方网站</span>
+        <h1>女性成长视频：<span class="hl">女性自我成长</span>与生活记录的高品质内容平台</h1>
+        <p class="lead">她叙视频是企业级运营的女性成长视频品牌官网，深耕女性心理、生活记录与健康科普垂直领域，以原创、正版、高清的专业内容，陪伴每一位创作者与用户真实成长。</p>
+        <p class="hero-sub">作为值得信赖的女性成长视频平台，我们持续搭建多元、包容的内容生态，让真实故事产生温暖力量。</p>
+        <div class="hero-stats">
+          <div class="st"><b>3,860+</b><span>原创视频作品</span></div>
+          <div class="st"><b>216 万</b><span>社区注册用户</span></div>
+          <div class="st"><b>98.6%</b><span>用户口碑好评率</span></div>
+        </div>
+        <div class="hero-cta">
+          <a href="#videos" class="btn btn-primary">观看精品内容
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </a>
+          <a href="#authors" class="btn btn-ghost">认识创作者</a>
+          <button class="btn btn-ghost" type="button" id="shareHero">分享官网</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="main-img">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 680'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fdeef2'/%3E%3Cstop offset='1' stop-color='%23f2eefb'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e35d7a'/%3E%3Cstop offset='1' stop-color='%238a76c9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='680' fill='url(%23g1)'/%3E%3Ccircle cx='620' cy='150' r='120' fill='%23e35d7a' opacity='.14'/%3E%3Ccircle cx='160' cy='540' r='150' fill='%238a76c9' opacity='.12'/%3E%3Crect x='120' y='150' width='250' height='330' rx='24' fill='%23ffffff' opacity='.9'/%3E%3Crect x='150' y='190' width='190' height='14' rx='7' fill='url(%23g2)' opacity='.8'/%3E%3Crect x='150' y='222' width='150' height='10' rx='5' fill='%23c9bfd0'/%3E%3Crect x='150' y='248' width='180' height='10' rx='5' fill='%23c9bfd0'/%3E%3Crect x='150' y='300' width='190' height='120' rx='14' fill='%23fdeef2'/%3E%3Cpath d='M220 372l36-44 30 36 22-22 32 40z' fill='%23e35d7a' opacity='.55'/%3E%3Ccircle cx='192' cy='336' r='11' fill='%23f0b6c5'/%3E%3Cpath d='M410 250c60-40 130-20 150 40s-30 120-100 130-140-50-120-110 30-40 70-60z' fill='url(%23g2)' opacity='.85'/%3E%3Ccircle cx='500' cy='380' r='46' fill='%23ffffff' opacity='.55'/%3E%3Cpath d='M480 380l14 14 26-30' stroke='%23b8435e' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='410' y='470' width='280' height='90' rx='16' fill='%23ffffff' opacity='.85'/%3E%3Ccircle cx='450' cy='515' r='22' fill='%23f2eefb'/%3E%3Ccircle cx='450' cy='515' r='10' fill='%23e35d7a'/%3E%3Crect x='490' y='500' width='150' height='9' rx='4' fill='%23c9bfd0'/%3E%3Crect x='490' y='520' width='110' height='9' rx='4' fill='%23e0d6e6'/%3E%3C/svg%3E" alt="她叙视频官网首屏主视觉：女性成长专题与创作者内容工作台" width="800" height="680">
+        </div>
+        <div class="badge-live"><i></i> 冬日成长季直播中</div>
+        <div class="float-card">
+          <div class="fc-top"><span class="dot"></span><b>本周新上线</b></div>
+          <p>18 条女性心理与生活记录原创视频，官方发布，高清正版。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S3 主内容入口：重点视频 + 文字列表 ========== -->
+<section class="sec" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sh-left">
+        <span class="eyebrow">视频精选</span>
+        <h2>女性成长视频精品内容，记录真实成长的力量</h2>
+        <p>由平台签约创作者与企业编辑团队共同出品，覆盖日常记录、心理科普、人物访谈等方向，全部高清原创、正版发布。</p>
+      </div>
+      <a href="#topics" class="btn btn-ghost">全部专题</a>
+    </div>
+
+    <div class="video-feature">
+      <article class="vf-card">
+        <div class="vf-thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Cdefs%3E%3ClinearGradient id='v1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f7d6e0'/%3E%3Cstop offset='1' stop-color='%23d9d0f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='720' height='405' fill='url(%23v1)'/%3E%3Ccircle cx='590' cy='90' r='90' fill='%23ffffff' opacity='.35'/%3E%3Crect x='70' y='110' width='300' height='200' rx='18' fill='%23ffffff' opacity='.82'/%3E%3Crect x='100' y='145' width='180' height='13' rx='6' fill='%23b8435e' opacity='.75'/%3E%3Crect x='100' y='172' width='220' height='9' rx='4' fill='%23cdc2d6'/%3E%3Crect x='100' y='192' width='160' height='9' rx='4' fill='%23cdc2d6'/%3E%3Crect x='100' y='230' width='240' height='52' rx='10' fill='%23fdeef2'/%3E%3Cpath d='M130 262h30l18-22 20 26 16-16 26 30z' fill='%23e35d7a' opacity='.5'/%3E%3Ccircle cx='520' cy='260' r='74' fill='%238a76c9' opacity='.3'/%3E%3Ccircle cx='520' cy='260' r='34' fill='%23ffffff' opacity='.75'/%3E%3Cpath d='M510 250l18 10-18 10z' fill='%23b8435e'/%3E%3C/svg%3E" alt="女性成长视频专题片《从书房到镜头：一位女性的自我重建》封面" width="720" height="405">
+          <span class="play-badge">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            18:42
+          </span>
+        </div>
+        <div class="vf-body">
+          <div class="tag-row"><span class="tag">封面推荐</span><span class="tag lav">人物访谈</span></div>
+          <h3>从书房到镜头：一位女性的自我重建</h3>
+          <p class="desc">她用三年时间记录情绪、身体与职业的转向。这期女性成长视频以访谈加日常影像的方式，讲述普通人如何从低谷里找回节奏，也展示创作者在幕后如何处理选题与伦理边界。</p>
+          <div class="meta-row">
+            <span class="author">作者 · 林见鹿</span>
+            <span>12.4万播放</span>
+            <span>3,182 收藏</span>
+            <span class="actions">
+              <button class="act like-btn" type="button" data-count="1820"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10V9l4-6a2 2 0 0 1 3.6 1.3L16 9h4a2 2 0 0 1 2 2.3l-1.2 7A2 2 0 0 1 18.8 20H10z"/></svg><span>1,820</span></button>
+              <button class="act fav-btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.5A3.9 3.9 0 0 1 12 7a3.9 3.9 0 0 1 7 3.5C19 15.6 12 20 12 20z"/></svg><span>收藏</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <div class="video-list">
+        <div class="vl-item">
+          <span class="vl-num">01</span>
+          <div class="vl-content">
+            <h3>三十岁之后，我重新学习好好吃饭</h3>
+            <p class="excerpt">从情绪性进食到规律三餐，她用 90 天记录身体与食物关系的修复，附带可执行清单。</p>
+            <div class="vl-meta">
+              <span>作者 · 阿麦</span><span>8.6万播放</span>
+              <button class="minibtn like-mini" type="button" data-count="963">赞 963</button>
+              <button class="minibtn fav-mini" type="button">收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vl-item">
+          <span class="vl-num">02</span>
+          <div class="vl-content">
+            <h3>职场妈妈的一天：时间是怎么被切碎的</h3>
+            <p class="excerpt">以时间轴拍摄法呈现通勤、会议与睡前陪伴，真实呈现职场女性的日常调度。</p>
+            <div class="vl-meta">
+              <span>作者 · 周幕白</span><span>6.1万播放</span>
+              <button class="minibtn like-mini" type="button" data-count="712">赞 712</button>
+              <button class="minibtn fav-mini" type="button">收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vl-item">
+          <span class="vl-num">03</span>
+          <div class="vl-content">
+            <h3>关于焦虑的三次深夜对话</h3>
+            <p class="excerpt">心理咨询师与三位女性的对谈，梳理焦虑触发点与可操作的呼吸练习方法。</p>
+            <div class="vl-meta">
+              <span>作者 · 苏晴工作室</span><span>15.3万播放</span>
+              <button class="minibtn like-mini" type="button" data-count="2410">赞 2,410</button>
+              <button class="minibtn fav-mini" type="button">收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vl-item">
+          <span class="vl-num">04</span>
+          <div class="vl-content">
+            <h3>第一次独自旅行，我拍下了这些画面</h3>
+            <p class="excerpt">一位新手创作者用手机记录的七日城市漫游，兼顾安全提示与路线攻略。</p>
+            <div class="vl-meta">
+              <span>作者 · 南栀</span><span>4.8万播放</span>
+              <button class="minibtn like-mini" type="button" data-count="528">赞 528</button>
+              <button class="minibtn fav-mini" type="button">收藏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <article class="card">
+        <div class="thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23f2eefb'/%3E%3Cpath d='M0 300c90-70 150-30 220-80s160-110 250-70 170 60 170 60v150H0z' fill='%238a76c9' opacity='.22'/%3E%3Ccircle cx='500' cy='110' r='56' fill='%23e35d7a' opacity='.3'/%3E%3Crect x='70' y='80' width='180' height='200' rx='14' fill='%23ffffff' opacity='.9'/%3E%3Crect x='95' y='110' width='110' height='11' rx='5' fill='%238a76c9'/%3E%3Crect x='95' y='134' width='130' height='8' rx='4' fill='%23cdc2d6'/%3E%3Crect x='95' y='152' width='96' height='8' rx='4' fill='%23cdc2d6'/%3E%3Ccircle cx='120' cy='215' r='22' fill='%23fdedf2'/%3E%3Cpath d='M112 215l7 7 13-15' stroke='%23e35d7a' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Crect x='160' y='205' width='60' height='8' rx='4' fill='%23e0d6e6'/%3E%3C/svg%3E" alt="职场女性时间管理与效率方法视频封面" width="640" height="360">
+        </div>
+        <div class="cb">
+          <div class="tag-row"><span class="tag">实用技巧</span><span class="tag lav">职场日常</span></div>
+          <h3>把一天分成四块：职场女性的时间管理实验</h3>
+          <p class="excerpt">连续 21 天记录时间去向，用四象限法重排任务优先级，给出可复制的排程模板与工具建议。</p>
+          <div class="bottom">
+            <span>作者 · 周幕白</span><span>5.2万播放</span>
+            <span class="actions">
+              <button class="act like-btn" type="button" data-count="486"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10V9l4-6a2 2 0 0 1 3.6 1.3L16 9h4a2 2 0 0 1 2 2.3l-1.2 7A2 2 0 0 1 18.8 20H10z"/></svg><span>486</span></button>
+              <button class="act fav-btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.5A3.9 3.9 0 0 1 12 7a3.9 3.9 0 0 1 7 3.5C19 15.6 12 20 12 20z"/></svg><span>收藏</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23fdeef2'/%3E%3Ccircle cx='150' cy='180' r='88' fill='%23ffffff' opacity='.85'/%3E%3Ccircle cx='150' cy='180' r='56' fill='%23f0b6c5'/%3E%3Cpath d='M150 140c26 0 40 20 40 42s-14 42-40 42-40-20-40-42 14-42 40-42z' fill='%23e35d7a' opacity='.7'/%3E%3Crect x='290' y='110' width='280' height='18' rx='9' fill='%23ffffff'/%3E%3Crect x='290' y='146' width='230' height='12' rx='6' fill='%23ffffff' opacity='.75'/%3E%3Crect x='290' y='176' width='260' height='12' rx='6' fill='%23ffffff' opacity='.75'/%3E%3Crect x='290' y='216' width='120' height='34' rx='17' fill='%23e35d7a'/%3E%3Ctext x='350' y='239' font-size='16' fill='%23fff' text-anchor='middle' font-family='sans-serif'%3E开始%3C/text%3E%3C/svg%3E" alt="女性情绪自救手册心理科普视频封面" width="640" height="360">
+        </div>
+        <div class="cb">
+          <div class="tag-row"><span class="tag">知识科普</span><span class="tag lav">治愈影像</span></div>
+          <h3>情绪自救手册：四个可以立刻开始的小练习</h3>
+          <p class="excerpt">把心理学工具拆解成五分钟以内的日常练习，配合画面引导，适合在通勤与睡前使用。</p>
+          <div class="bottom">
+            <span>作者 · 苏晴工作室</span><span>9.9万播放</span>
+            <span class="actions">
+              <button class="act like-btn" type="button" data-count="1327"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10h3zm3 10V9l4-6a2 2 0 0 1 3.6 1.3L16 9h4a2 2 0 0 1 2 2.3l-1.2 7A2 2 0 0 1 18.8 20H10z"/></svg><span>1,327</span></button>
+              <button class="act fav-btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.5A3.9 3.9 0 0 1 12 7a3.9 3.9 0 0 1 7 3.5C19 15.6 12 20 12 20z"/></svg><span>收藏</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S4 专题企划 ========== -->
+<section class="sec" id="topics" style="padding-top:0">
+  <div class="wrap">
+    <div class="topic-band">
+      <div class="tb-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2>冬日成长季：女性成长视频三个长期企划</h2>
+          <p style="font-size:14px;color:var(--ink-2);margin-top:6px">由官方发布、持续运营，围绕真实生活与专业视角展开，欢迎报名参与共创。</p>
+        </div>
+        <a href="#submit" class="btn btn-primary">报名参与</a>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="tc-top">
+            <h3>她的二十四小时</h3>
+            <span class="status live">更新中</span>
+          </div>
+          <p class="tc-desc">以一天为时间单位，记录不同城市、不同职业女性的生活切片，呈现多元真实的选择。</p>
+          <ul class="tc-list">
+            <li>凌晨四点的早餐店主理人</li>
+            <li>三班倒护士的通勤与休息</li>
+            <li>自由插画师的深夜工作台</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <div class="tc-top">
+            <h3>与自己对话的一百天</h3>
+            <span class="status live">更新中</span>
+          </div>
+          <p class="tc-desc">联合心理咨询师共同策划，以影像日记方式呈现情绪觉察、身体照顾与关系修复。</p>
+          <ul class="tc-list">
+            <li>情绪日记怎么写才有效</li>
+            <li>身体扫描练习完整示范</li>
+            <li>关系中的边界感如何建立</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <div class="tc-top">
+            <h3>创作者的幕后工作台</h3>
+            <span class="status soon">即将上线</span>
+          </div>
+          <p class="tc-desc">面向女性成长视频创作者，拆解选题、拍摄、剪辑与内容伦理，帮助新人完成第一条原创视频。</p>
+          <ul class="tc-list">
+            <li>手机拍摄的稳定与收音技巧</li>
+            <li>访谈类视频的提纲设计</li>
+            <li>敏感话题的呈现尺度</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S5 创作者矩阵（双列简介） ========== -->
+<section class="sec" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sh-left">
+        <span class="eyebrow">创作者矩阵</span>
+        <h2>平台签约创作者，女性成长视频的内容主力</h2>
+        <p>每位创作者都经过官方审核与内容培训，在垂直领域持续产出原创、正版、高清的精品内容。</p>
+      </div>
+    </div>
+    <div class="author-grid">
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#e35d7a,#c9618a)">林</div>
+        <div class="ac-body">
+          <div class="ac-top"><h3>林见鹿</h3><span class="verified">官方认证</span></div>
+          <div class="field">人物访谈 · 女性成长</div>
+          <p class="bio">纪录片导演出身，擅长长时间跟拍与深度访谈。她相信真实的生活细节比任何台词都有力量，近三年专注女性自我成长主题，作品多次入选平台年度精品内容。</p>
+          <div class="nums"><span><b>86</b> 作品</span><span><b>24.6万</b> 粉丝</span><span><b>9.2</b> 万赞</span></div>
+          <button class="author-more" type="button" data-author="林见鹿">查看主页 →</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#8a76c9,#6f5bb5)">苏</div>
+        <div class="ac-body">
+          <div class="ac-top"><h3>苏晴工作室</h3><span class="verified">官方认证</span></div>
+          <div class="field">心理科普 · 情绪健康</div>
+          <p class="bio">由三位注册心理咨询师组成的内容团队，坚持用通俗语言讲清心理学概念。她们为每条视频配备参考资料与练习清单，强调内容边界与用户安全，是社区里口碑稳定的专业创作者。</p>
+          <div class="nums"><span><b>112</b> 作品</span><span><b>31.2万</b> 粉丝</span><span><b>13.8</b> 万赞</span></div>
+          <button class="author-more" type="button" data-author="苏晴工作室">查看主页 →</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#d98a4a,#c07d18)">阿</div>
+        <div class="ac-body">
+          <div class="ac-top"><h3>阿麦</h3><span class="verified">官方认证</span></div>
+          <div class="field">美食烹饪 · 身体与饮食</div>
+          <p class="bio">从烘焙师转做视频创作者，擅长把厨房里的琐碎拍成治愈影像。她记录自己与食物的关系修复过程，也分享可复制的家常食谱，希望陪伴更多人好好吃饭、认真生活。</p>
+          <div class="nums"><span><b>64</b> 作品</span><span><b>17.9万</b> 粉丝</span><span><b>6.4</b> 万赞</span></div>
+          <button class="author-more" type="button" data-author="阿麦">查看主页 →</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#3f8fae,#2f6f8a)">周</div>
+        <div class="ac-body">
+          <div class="ac-top"><h3>周幕白</h3><span class="verified">官方认证</span></div>
+          <div class="field">职场日常 · 时间管理</div>
+          <p class="bio">互联网从业八年的产品经理，用数据化的方式记录职场与生活。她喜欢把方法论做成可视化图表，视频节奏克制、信息密度高，是许多职场女性用户的收藏首选。</p>
+          <div class="nums"><span><b>51</b> 作品</span><span><b>12.3万</b> 粉丝</span><span><b>4.7</b> 万赞</span></div>
+          <button class="author-more" type="button" data-author="周幕白">查看主页 →</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#5aa87a,#3f8a62)">南</div>
+        <div class="ac-body">
+          <div class="ac-top"><h3>南栀</h3><span class="verified">官方认证</span></div>
+          <div class="field">城市探索 · 旅行见闻</div>
+          <p class="bio">自由摄影与旅行内容创作者，习惯一个人出发。她的镜头偏向安静的街角与清晨市场，视频里常附路线与安全提醒，鼓励更多女性在能力范围内去看世界。</p>
+          <div class="nums"><span><b>73</b> 作品</span><span><b>9.8万</b> 粉丝</span><span><b>5.1</b> 万赞</span></div>
+          <button class="author-more" type="button" data-author="南栀">查看主页 →</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#c9536d,#8a76c9)">孟</div>
+        <div class="ac-body">
+          <div class="ac-top"><h3>孟一叶</h3><span class="verified">官方认证</span></div>
+          <div class="field">手作 DIY · 艺术美学</div>
+          <p class="bio">陶艺与织物手作者，工作室常驻景德镇。她把创作过程拍成慢节奏影像，强调手作里的耐心与不完美，也愿意公开失败与重做的过程，让内容更有真实的温度。</p>
+          <div class="nums"><span><b>39</b> 作品</span><span><b>7.6万</b> 粉丝</span><span><b>3.3</b> 万赞</span></div>
+          <button class="author-more" type="button" data-author="孟一叶">查看主页 →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S6 用户评价（双列短评 + 评分摘要） ========== -->
+<section class="sec" id="comments" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sh-left">
+        <span class="eyebrow">社区口碑</span>
+        <h2>用户评价：女性成长视频平台的真实反馈</h2>
+        <p>来自社区用户的评价与讨论，多维度呈现内容品质与使用体验。平台坚持用户至上，持续优化。</p>
+      </div>
+      <button class="btn btn-ghost" type="button" id="joinComment">写一条评价</button>
+    </div>
+
+    <div class="rating-summary">
+      <div class="big">4.8</div>
+      <div class="rs-meta">
+        <span class="stars">★★★★★</span>
+        综合评分 · 来自 12,684 条社区评价
+      </div>
+      <div class="rs-bars">
+        <div class="rs-bar"><span>内容品质</span><span class="track"><span class="fill" style="width:96%"></span></span></div>
+        <div class="rs-bar"><span>专业程度</span><span class="track"><span class="fill" style="width:92%"></span></span></div>
+        <div class="rs-bar"><span>社区氛围</span><span class="track"><span class="fill" style="width:89%"></span></span></div>
+      </div>
+    </div>
+
+    <div class="comment-grid">
+      <article class="cmt">
+        <div class="cm-top">
+          <span class="cm-av" style="background:#e35d7a">小</span>
+          <div><div class="cm-name">小禾苗</div><div class="cm-time">3 小时前</div></div>
+          <span class="cm-stars">★★★★★</span>
+        </div>
+        <p>「情绪自救手册」那一期我反复看了三遍。没有空泛的鼓励，都是能立刻做的练习，跟着做完呼吸确实平静了一些。希望这类女性成长视频多做。</p>
+        <div class="cm-foot"><button type="button">有用 128</button><button type="button">回复</button></div>
+      </article>
+      <article class="cmt">
+        <div class="cm-top">
+          <span class="cm-av" style="background:#8a76c9">橙</span>
+          <div><div class="cm-name">橙子不是橘子</div><div class="cm-time">昨天</div></div>
+          <span class="cm-stars">★★★★☆</span>
+        </div>
+        <p>整体内容很扎实，画质也稳定在真正的高清水准。唯一想提的是访谈篇幅有点长，如果能加时间轴章节跳转就更方便通勤时看了。</p>
+        <div class="cm-foot"><button type="button">有用 96</button><button type="button">回复</button></div>
+      </article>
+      <article class="cmt">
+        <div class="cm-top">
+          <span class="cm-av" style="background:#d98a4a">林</span>
+          <div><div class="cm-name">林间有风</div><div class="cm-time">2 天前</div></div>
+          <span class="cm-stars">★★★★★</span>
+        </div>
+        <p>阿麦的厨房系列真的很治愈。她把失败和翻车也剪进去，看的时候会觉得这是真实的人在生活，而不是精修过的样板。收藏夹里已经有一整个列表了。</p>
+        <div class="cm-foot"><button type="button">有用 74</button><button type="button">回复</button></div>
+      </article>
+      <article class="cmt">
+        <div class="cm-top">
+          <span class="cm-av" style="background:#3f8fae">陈</span>
+          <div><div class="cm-name">陈小满</div><div class="cm-time">3 天前</div></div>
+          <span class="cm-stars">★★★★★</span>
+        </div>
+        <p>作为一个刚开始做内容的新人，幕后工作台专题帮了我大忙。收音和提纲的讲解很具体，照着做第一条片子顺利发布，评论区也很友好。</p>
+        <div class="cm-foot"><button type="button">有用 61</button><button type="button">回复</button></div>
+      </article>
+      <article class="cmt">
+        <div class="cm-top">
+          <span class="cm-av" style="background:#5aa87a">一</span>
+          <div><div class="cm-name">一只慢慢</div><div class="cm-time">4 天前</div></div>
+          <span class="cm-stars">★★★★☆</span>
+        </div>
+        <p>南栀的独自旅行视频让我第一次敢安排一个人的短途。路线和安全提示写得很细，这一点比其他平台做得好。要是能下载离线版就更好了。</p>
+        <div class="cm-foot"><button type="button">有用 53</button><button type="button">回复</button></div>
+      </article>
+      <article class="cmt">
+        <div class="cm-top">
+          <span class="cm-av" style="background:#c9536d">禾</span>
+          <div><div class="cm-name">禾下乘凉</div><div class="cm-time">5 天前</div></div>
+          <span class="cm-stars">★★★★★</span>
+        </div>
+        <p>很喜欢这个平台的社区氛围，评论区很少互相攻击，更多的是分享自己的经历。作为陪伴式的女性成长视频品牌官网，这一点很难得。</p>
+        <div class="cm-foot"><button type="button">有用 88</button><button type="button">回复</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 数据榜单 + 企业动态 ========== -->
+<section class="sec" id="rank" style="padding-top:44px">
+  <div class="wrap">
+    <div class="dual-col">
+      <div>
+        <span class="eyebrow">数据榜单</span>
+        <h2 style="margin-bottom:20px">本周女性成长视频热度榜</h2>
+        <div class="rank-list">
+          <div class="rank-item">
+            <span class="rk">1</span>
+            <div class="rk-body"><h3>三十岁之后，我重新学习好好吃饭</h3><span>阿麦 · 8.6万播放 · 收藏 3,412</span></div>
+            <span class="rk-trend">↑ 12</span>
+          </div>
+          <div class="rank-item">
+            <span class="rk">2</span>
+            <div class="rk-body"><h3>关于焦虑的三次深夜对话</h3><span>苏晴工作室 · 15.3万播放 · 收藏 6,208</span></div>
+            <span class="rk-trend">↑ 5</span>
+          </div>
+          <div class="rank-item">
+            <span class="rk">3</span>
+            <div class="rk-body"><h3>从书房到镜头：一位女性的自我重建</h3><span>林见鹿 · 12.4万播放 · 收藏 3,182</span></div>
+            <span class="rk-trend down">↓ 1</span>
+          </div>
+          <div class="rank-item">
+            <span class="rk">4</span>
+            <div class="rk-body"><h3>把一天分成四块：时间管理实验</h3><span>周幕白 · 5.2万播放 · 收藏 2,014</span></div>
+            <span class="rk-trend">↑ 8</span>
+          </div>
+          <div class="rank-item">
+            <span class="rk">5</span>
+            <div class="rk-body"><h3>第一次独自旅行，我拍下了这些画面</h3><span>南栀 · 4.8万播放 · 收藏 1,876</span></div>
+            <span class="rk-trend">↑ 3</span>
+          </div>
+          <div class="rank-item">
+            <span class="rk">6</span>
+            <div class="rk-body"><h3>一只手作杯子的十七道工序</h3><span>孟一叶 · 3.9万播放 · 收藏 1,402</span></div>
+            <span class="rk-trend down">↓ 2</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">企业动态 · 官方发布</span>
+        <h2 style="margin-bottom:20px">品牌更新与内容运营日志</h2>
+        <div class="news-list">
+          <div class="news-item">
+            <div class="date"><b>28</b><span>11月</span></div>
+            <div class="n-body"><h3>「创作者的幕后工作台」专题内容完成拍摄</h3><p>官方发布首批 8 条创作技巧视频，12 月上旬陆续上线。</p></div>
+          </div>
+          <div class="news-item">
+            <div class="date"><b>21</b><span>11月</span></div>
+            <div class="n-body"><h3>年度女性成长视频创作者招募正式报名</h3><p>面向社区开放投稿入口，通过评审者可获得平台创作支持。</p></div>
+          </div>
+          <div class="news-item">
+            <div class="date"><b>14</b><span>11月</span></div>
+            <div class="n-body"><h3>内容安全与心理话题呈现规范更新</h3><p>联合专业顾问修订访谈类内容指引，守护用户观看体验。</p></div>
+          </div>
+          <div class="news-item">
+            <div class="date"><b>05</b><span>11月</span></div>
+            <div class="n-body"><h3>平台播放体验升级，支持高清下载</h3><p>移动端新增离线缓存，社区创作者可下载自己的原创源片。</p></div>
+          </div>
+        </div>
+        <div class="news-corner"><a href="#faq">查看完整更新日志 →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S6 图文索引 ========== -->
+<section class="sec" id="index" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sh-left">
+        <span class="eyebrow">图文索引</span>
+        <h2>不能只看视频的时候，读这些精选图文</h2>
+        <p>由创作者整理的延伸阅读与操作清单，与女性成长视频内容一一对应，方便收藏后慢慢消化。</p>
+      </div>
+    </div>
+    <div class="index-list">
+      <article class="index-item">
+        <div class="idx-thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23f7f2ea'/%3E%3Crect x='40' y='40' width='180' height='220' rx='10' fill='%23ffffff'/%3E%3Crect x='60' y='66' width='86' height='10' rx='5' fill='%23d98a4a'/%3E%3Crect x='60' y='90' width='140' height='7' rx='3' fill='%23e4dcd2'/%3E%3Crect x='60' y='106' width='120' height='7' rx='3' fill='%23e4dcd2'/%3E%3Crect x='60' y='122' width='132' height='7' rx='3' fill='%23e4dcd2'/%3E%3Ccircle cx='330' cy='150' r='76' fill='%23c07d18' opacity='.22'/%3E%3Cpath d='M296 150h68M330 116v68' stroke='%23c07d18' stroke-width='10' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E" alt="图文索引：21天时间管理实验的排程模板与工具清单" width="480" height="300">
+        </div>
+        <div class="idx-body">
+          <h3>图文清单：21 天时间管理实验的完整排程模板</h3>
+          <p>配合周幕白的视频使用，含每日记录表、四象限卡片与三条可立即开始的调整建议，适合直接下载打印。</p>
+          <div class="idx-tags"><span># 实用技巧</span><span># 职场日常</span><span>阅读约 6 分钟</span></div>
+        </div>
+      </article>
+      <article class="index-item">
+        <div class="idx-thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23eef3ef'/%3E%3Ccircle cx='360' cy='80' r='60' fill='%235aa87a' opacity='.25'/%3E%3Crect x='50' y='90' width='230' height='120' rx='14' fill='%23ffffff'/%3E%3Cpath d='M80 180l40-46 40 52 30-34 40 44z' fill='%235aa87a' opacity='.4'/%3E%3Ccircle cx='105' cy='122' r='12' fill='%23a9d3b8'/%3E%3Crect x='50' y='228' width='120' height='9' rx='4' fill='%23cfe0d4'/%3E%3Crect x='50' y='248' width='90' height='9' rx='4' fill='%23cfe0d4'/%3E%3C/svg%3E" alt="图文索引：独自旅行安全准备与路线规划备忘" width="480" height="300">
+        </div>
+        <div class="idx-body">
+          <h3>出发前必看：独自旅行的安全准备与路线规划备忘</h3>
+          <p>南栀整理的行前检查表，涵盖住宿筛选、紧急联系人、随身物品与每日报备节奏，语气克制实用。</p>
+          <div class="idx-tags"><span># 城市探索</span><span># 旅行见闻</span><span>阅读约 8 分钟</span></div>
+        </div>
+      </article>
+      <article class="index-item">
+        <div class="idx-thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23f2eefb'/%3E%3Cpath d='M0 240c70-40 130-10 210-50s140-60 270-20v130H0z' fill='%238a76c9' opacity='.2'/%3E%3Crect x='120' y='70' width='240' height='160' rx='16' fill='%23ffffff'/%3E%3Crect x='150' y='100' width='120' height='11' rx='5' fill='%238a76c9'/%3E%3Crect x='150' y='126' width='170' height='8' rx='4' fill='%23d8d0e8'/%3E%3Crect x='150' y='144' width='150' height='8' rx='4' fill='%23d8d0e8'/%3E%3Crect x='150' y='176' width='70' height='26' rx='13' fill='%23e35d7a' opacity='.8'/%3E%3C/svg%3E" alt="图文索引：情绪日记的四个记录维度示例" width="480" height="300">
+        </div>
+        <div class="idx-body">
+          <h3>情绪日记怎么写：四个维度与真实范例</h3>
+          <p>苏晴工作室公开课程配套材料，从事件、感受、身体反应到需要的支持，附三段脱敏范例。</p>
+          <div class="idx-tags"><span># 知识科普</span><span># 治愈影像</span><span>阅读约 10 分钟</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S4 关键词解析（深度，800字+） ========== -->
+<section class="sec deep" id="deep">
+  <div class="wrap">
+    <div class="deep-grid">
+      <aside class="deep-aside">
+        <span class="eyebrow">深度解析</span>
+        <h2>为什么女性成长视频值得被认真对待</h2>
+        <p class="desc">这是一份面向创作者与用户的平台说明。我们试着把「女性成长视频」这个词拆开，讲清它背后的内容标准、制作方法与社区约定，也说明她叙视频在做什么。</p>
+        <ul class="quickpoints">
+          <li>理解为真实的成长，而非完美的人设</li>
+          <li>强调专业支撑与内容边界</li>
+          <li>坚持原创、正版与高清品质</li>
+          <li>以社区共创保持长期活力</li>
+        </ul>
+      </aside>
+      <div class="deep-text">
+        <h3>从词义说起：女性成长视频到底在记录什么</h3>
+        <p>把「女性成长视频」当作一个内容品类来看，它至少包含三层含义。第一层是主体，指以女性真实经验为叙述核心；第二层是过程，关注变化本身而不是结论；第三层是媒介，说明它最终以视频这一形式呈现，具备可观看、可回看、可讨论的特性。三层叠加，才构成这个品类的完整边界。她叙视频在搭建内容库时，会要求创作者在选题阶段就回答三个问题：这条片子记录的是谁的哪段经历？变化发生在哪些具体细节里？看完之后，观众能带走什么可执行的东西？如果三个问题回答不清，选题就会被退回重做。这不是为了为难创作者，而是为了让平台上的每一条内容都有落脚点，而不是停留在情绪化的空转。</p>
+        <h3>内容的三个方向：记录、解释与陪伴</h3>
+        <p>实际运营中，我们把女性成长视频分成三个方向。记录类以日常影像为主，比如「她的二十四小时」专题里的通勤、做饭、深夜加班，强调时间线与现场感，剪辑上尽量少用煽情配乐；解释类由专业人士参与，比如苏晴工作室的心理科普，要求每个概念都配一个生活化例子，并附参考书目；陪伴类介于两者之间，创作者在镜头前讲述自己的挣扎与调整，观众在评论区回应，形成一种轻量但持续的联结。三个方向的比例大致是三比三比四，陪伴类占比最高，因为它的制作门槛相对友好，也更适合新人创作者起步。我们会在投稿入口明确标注每个方向的制作规范，避免新人把记录类拍成流水账，或把解释类做成枯燥的课件朗读。</p>
+        <h3>制作标准：原创、正版、高清与伦理边界</h3>
+        <p>在技术层面，平台对女性成长视频有一份清单式的要求：原创声明必须真实，引用素材需标明来源与授权，正版音乐库向签约创作者开放；画面分辨率不低于 1080p，访谈类视频需保证人声清晰、环境音可控；字幕需人工校对，专有名词与心理学术语要统一译法。比技术更重要的是伦理边界。涉及身体、关系、创伤的话题，创作者需要提前说明内容提示，避免使用惊悚化标题，不得未经同意拍摄他人，也不得把个体经历包装成普适结论。平台会安排内容编辑与外部顾问共同审看敏感选题，必要时要求补拍或调整表述。这些规则看起来琐碎，但它们决定了内容生态能否长期健康地运转，也决定了用户是否愿意把这里当作一个值得信赖的平台。</p>
+        <h3>社区与运营：让一次观看变成长期陪伴</h3>
+        <p>视频发出去只是开始。她叙视频希望社区里的互动是具体的，所以我们在评论区鼓励「说出你自己的版本」，而不是简单的点赞接龙；在专题页设置投票与共创征集，让用户决定下一期拍什么；在创作者侧提供数据看板，展示完播率、收藏率与评论关键词，帮助作者理解观众真正在意什么。每年我们会做一次内容回顾，把当年最有影响力的女性成长视频整理成合辑，同时公开当年的内容治理报告，包括下架数量与原因分布。这种透明是品牌口碑的一部分。我们相信，一个持续运营的社区需要共同的规则、稳定的节奏和真实的反馈，三者缺一不可。也正因如此，平台愿意把资源投入到创作者的成长上，因为创作者的成长，最终会变成观众能看见的陪伴。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S7 辅助区：合作墙 + FAQ + 投稿 CTA ========== -->
+<section class="sec" id="partners" style="padding-bottom:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sh-left">
+        <span class="eyebrow">合作品牌</span>
+        <h2>与我们共同推动女性成长视频内容生态的伙伴</h2>
+        <p>平台与内容机构、公益组织、图书出版与健康品牌保持长期合作，共同探索更有品质的表达。</p>
+      </div>
+    </div>
+    <div class="partner-grid">
+      <div class="partner"><div class="p-mark" style="background:#e35d7a">知</div><span>知微心理</span></div>
+      <div class="partner"><div class="p-mark" style="background:#8a76c9">光</div><span>光合书店</span></div>
+      <div class="partner"><div class="p-mark" style="background:#d98a4a">麦</div><span>麦田厨房</span></div>
+      <div class="partner"><div class="p-mark" style="background:#5aa87a">行</div><span>行野户外</span></div>
+      <div class="partner"><div class="p-mark" style="background:#3f8fae">镜</div><span>镜界影像</span></div>
+      <div class="partner"><div class="p-mark" style="background:#c9536d">她</div><span>她力量公益</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:36px">
+  <div class="wrap">
+    <div class="sec-head" style="justify-content:center;text-align:center">
+      <div class="sh-left" style="margin:0 auto">
+        <span class="eyebrow" style="justify-content:center">常见问题</span>
+        <h2>关于她叙视频官网，你可能想知道</h2>
+      </div>
+    </div>
+    <div class="faq-wrap">
+      <details class="faq" open>
+        <summary>平台上的女性成长视频都是原创的吗？<span class="plus">+</span></summary>
+        <div class="ans">平台签约创作者发布的内容均需提交原创声明，企业编辑团队负责的专题同样标注出品方。引用素材需标明来源与授权，音乐与字体来自正版库。若发现侵权，可通过页面底部的联系渠道反馈，我们会在核实后处理。</div>
+      </details>
+      <details class="faq">
+        <summary>如何成为平台的视频创作者？<span class="plus">+</span></summary>
+        <div class="ans">点击页头或页面底部的「投稿」入口，填写基本信息与作品链接即可报名。通过初审后，编辑会安排一次线上沟通，说明内容规范与制作标准。新人可从陪伴类短内容起步，平台提供选题库与剪辑指导，帮助完成第一条原创视频。</div>
+      </details>
+      <details class="faq">
+        <summary>内容涉及心理话题时，平台有怎样的审核机制？<span class="plus">+</span></summary>
+        <div class="ans">涉及情绪、关系与身体议题的选题，需在脚本阶段提交内容说明。平台编辑与外部专业顾问会共同评估表述是否准确、是否可能引发误导，并建议补充内容提示。我们不鼓励用夸张标题吸引点击，也不允许把个案经验写成普遍结论。</div>
+      </details>
+      <details class="faq">
+        <summary>视频可以下载或离线观看吗？<span class="plus">+</span></summary>
+        <div class="ans">移动端已支持高清缓存，登录后可在作品页选择下载。创作者的原创源片可自行下载备份。出于版权保护，第三方内容的下载功能受授权范围限制，具体以页面标识为准。</div>
+      </details>
+      <details class="faq">
+        <summary>社区评论有什么规范？<span class="plus">+</span></summary>
+        <div class="ans">我们鼓励具体、友善、基于自身经验的讨论。禁止人身攻击、地域歧视、未经同意的隐私披露与商业导流。评论区支持举报，运营团队会在工作日 24 小时内处理。多次违规的账号将被限制互动功能。</div>
+      </details>
+      <details class="faq">
+        <summary>平台如何保持内容品质与口碑？<span class="plus">+</span></summary>
+        <div class="ans">一是稳定的评审机制，所有精品内容需通过编辑复审；二是公开的数据看板，让创作者理解观众的完播与收藏反馈；三是年度内容治理报告，公开下架与调整情况。我们相信透明和持续运营，比短期流量更能积累值得信赖的品牌口碑。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="submit" style="padding-top:24px;padding-bottom:70px">
+  <div class="wrap">
+    <div class="cta-strip">
+      <div>
+        <h2>把你的故事拍成一条女性成长视频</h2>
+        <p>年度创作者招募正在进行。无论你是第一次拿起相机，还是已经稳定更新的作者，都可以在这里找到选题支持、制作指导与真实反馈的社区。</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-primary" type="button" id="submitCta">立即投稿</button>
+        <button class="btn btn-ghost" type="button" id="feedbackBtn">意见反馈</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S8 页脚 ========== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="brand">
+          <span class="mark" aria-hidden="true">她</span>
+          <span class="name">她叙视频<small>HERSTORY VIDEO</small></span>
+        </a>
+        <p>她叙视频官方网站，专注女性成长、心理与生活记录的视频内容平台。我们以原创、正版、高清的精品内容，与创作者共建真实、温暖、多元的社区。</p>
+        <div class="foot-note">深耕女性成长垂直领域 · 持续运营 · 用户至上<br>品牌内容版权归她叙视频及创作者所有</div>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#videos">视频精选</a>
+        <a href="#topics">专题企划</a>
+        <a href="#rank">热度榜单</a>
+        <a href="#index">图文索引</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#submit">投稿报名</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#deep">品牌故事</a>
+        <a href="#partners">合作品牌</a>
+        <a href="#deep">内容规范</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 她叙视频官方网站 · 版权所有 · 持续运营中</div>
+      <div class="fb-links">
+        <span>内容备案号：她叙网文〔2026〕0128 号</span>
+        <span>官方发布 未经授权禁止转载</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" type="button" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg>
+</button>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="创作者主页">
+    <h3 id="amName">创作者</h3>
+    <p class="m-sub" id="amField">领域</p>
+    <p id="amBio" style="font-size:13.8px;line-height:1.8;margin-bottom:16px"></p>
+    <div style="display:flex;gap:18px;font-size:13px;color:var(--ink-3);margin-bottom:18px" id="amNums"></div>
+    <div class="m-actions">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" data-close>关注创作者</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="分享">
+    <h3>分享她叙视频</h3>
+    <p class="m-sub">把这份女性成长视频内容清单发给朋友</p>
+    <div class="share-row">
+      <button class="share-item" type="button" data-share="微信"><span class="si" style="background:#3fbf8f">微</span>微信</button>
+      <button class="share-item" type="button" data-share="微博"><span class="si" style="background:#e35d7a">微</span>微博</button>
+      <button class="share-item" type="button" data-share="QQ"><span class="si" style="background:#3f8fae">Q</span>QQ</button>
+      <button class="share-item" type="button" data-share="收藏"><span class="si" style="background:#8a76c9">收</span>收藏</button>
+    </div>
+    <label for="shareLink">页面链接</label>
+    <div class="copy-row">
+      <input type="text" id="shareLink" readonly value="https://example.com/herstory">
+      <button class="btn btn-primary" type="button" id="copyLink">复制</button>
+    </div>
+    <div class="m-actions" style="margin-top:16px">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="投稿">
+    <h3>创作者投稿</h3>
+    <p class="m-sub">填写基本信息，编辑将在 3 个工作日内联系你</p>
+    <label for="sbTitle">作品标题</label>
+    <input type="text" id="sbTitle" placeholder="例如：三十岁之后，我重新学习好好吃饭">
+    <label for="sbDesc">内容简介</label>
+    <textarea id="sbDesc" rows="3" placeholder="简要说明选题方向、拍摄计划与想呈现的核心内容"></textarea>
+    <label for="sbContact">联系方式</label>
+    <input type="text" id="sbContact" placeholder="邮箱或其他可联系的方式">
+    <div class="m-actions" style="margin-top:16px">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交报名</button>
+    </div>
+  </div>
+</div>
+
+<!-- 评价弹窗 -->
+<div class="modal-mask" id="commentModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="写评价">
+    <h3>写一条社区评价</h3>
+    <p class="m-sub">你的真实感受会帮助其他用户了解平台内容</p>
+    <label for="cmText">评价内容</label>
+    <textarea id="cmText" rows="4" placeholder="说说你最喜欢的栏目、创作者或具体的一条视频"></textarea>
+    <div class="m-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="cmSend">发布评价</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="feedbackModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="意见反馈">
+    <h3>意见反馈</h3>
+    <p class="m-sub">帮助我们改进内容与使用体验</p>
+    <label for="fbText">反馈内容</label>
+    <textarea id="fbText" rows="4" placeholder="请描述你遇到的问题或希望新增的功能"></textarea>
+    <div class="m-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="fbSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  if(burger&&navLinks){
+    burger.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 搜索反馈 */
+  var searchInput=document.getElementById('searchInput');
+  var sf=document.getElementById('searchFeedback');
+  var sfText=document.getElementById('searchFeedbackText');
+  var pool=['女性成长视频','情绪自救手册','时间管理实验','独自旅行安全','情绪日记写法','手作的十七道工序','访谈幕后','好好吃饭'];
+  if(searchInput){
+    searchInput.addEventListener('input',function(){
+      var q=searchInput.value.trim();
+      if(!q){sf.classList.remove('show');return;}
+      var hit=pool.filter(function(item){return item.indexOf(q)>-1;});
+      sf.classList.add('show');
+      if(hit.length){
+        sfText.innerHTML='找到 '+hit.length+' 条相关推荐：'+hit.join(' · ');
+      }else{
+        sfText.innerHTML='暂未匹配到「'+q.replace(/[<>&]/g,'')+'」，试试「女性成长视频」「情绪」等关键词';
+      }
+    });
+    searchInput.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){
+        e.preventDefault();
+        var q=searchInput.value.trim();
+        if(q){toast('已按「'+q+'」为你筛选内容');}
+      }
+    });
+  }
+
+  /* 点赞 */
+  function bindLike(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      var on=btn.classList.toggle('on');
+      var t='';
+      if(btn.classList.contains('act')){
+        n=n+(on?1:-1);
+        t=(n).toLocaleString('en-US');
+      }else{
+        n=n+(on?1:-1);
+        t=(on?'已赞 ':'赞 ')+(n).toLocaleString('en-US');
+      }
+      btn.setAttribute('data-count',n);
+      if(span){span.textContent=t;}
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn,.like-mini'),function(b){bindLike(b);});
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn,.fav-mini'),function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      var span=btn.querySelector('span');
+      if(span){span.textContent=on?'已收藏':'收藏';}
+      toast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 作者弹窗 */
+  var authorModal=document.getElementById('authorModal');
+  var amName=document.getElementById('amName');
+  var amField=document.getElementById('amField');
+  var amBio=document.getElementById('amBio');
+  var amNums=document.getElementById('amNums');
+  var authorData={
+    '林见鹿':{field:'人物访谈 · 女性成长',bio:'纪录片导演出身，擅长长时间跟拍与深度访谈，相信真实的生活细节比台词更有力量。近三年专注女性自我成长主题，作品多次入选平台年度精品内容，并参与平台内容规范制定。',nums:'86 作品 · 24.6万 粉丝 · 9.2万 获赞'},
+    '苏晴工作室':{field:'心理科普 · 情绪健康',bio:'由三位注册心理咨询师组成的内容团队，坚持用通俗语言讲清心理学概念。每条视频配备参考资料与练习清单，强调内容边界与用户安全，是社区里口碑稳定的专业创作者。',nums:'112 作品 · 31.2万 粉丝 · 13.8万 获赞'},
+    '阿麦':{field:'美食烹饪 · 身体与饮食',bio:'从烘焙师转做视频创作者，擅长把厨房琐碎拍成治愈影像。她记录自己与食物关系的修复过程，也分享可复制的家常食谱，希望陪伴更多人好好吃饭、认真生活。',nums:'64 作品 · 17.9万 粉丝 · 6.4万 获赞'},
+    '周幕白':{field:'职场日常 · 时间管理',bio:'互联网从业八年的产品经理，用数据化方式记录职场与生活。喜欢把方法论做成可视化图表，视频节奏克制、信息密度高，是许多职场女性用户的收藏首选。',nums:'51 作品 · 12.3万 粉丝 · 4.7万 获赞'},
+    '南栀':{field:'城市探索 · 旅行见闻',bio:'自由摄影与旅行内容创作者，习惯一个人出发。镜头偏向安静的街角与清晨市场，视频常附路线与安全提醒，鼓励更多女性在能力范围内去看世界。',nums:'73 作品 · 9.8万 粉丝 · 5.1万 获赞'},
+    '孟一叶':{field:'手作 DIY · 艺术美学',bio:'陶艺与织物手作者，工作室常驻景德镇。她把创作过程拍成慢节奏影像，强调手作里的耐心与不完美，也愿意公开失败与重做的过程，让内容更真实。',nums:'39 作品 · 7.6万 粉丝 · 3.3万 获赞'}
+  };
+  Array.prototype.forEach.call(document.querySelectorAll('.author-more'),function(b){
+    b.addEventListener('click',function(){
+      var name=b.getAttribute('data-author');
+      var d=authorData[name]||{field:'创作者',bio:'这位创作者正在完善主页信息。',nums:''};
+      amName.textContent=name;
+      amField.textContent=d.field;
+      amBio.textContent=d.bio;
+      amNums.textContent=d.nums;
+      authorModal.classList.add('show');
+    });
+  });
+
+  /* 通用弹窗开关 */
+  function openModal(id){var m=document.getElementById(id);if(m)m.classList.add('show');}
+  function closeAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('.modal-mask'),function(m){m.classList.remove('show');});
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.modal-mask'),function(mask){
+    mask.addEventListener('click',function(e){
+      if(e.target===mask)closeAll();
+    });
+    Array.prototype.forEach.call(mask.querySelectorAll('[data-close]'),function(b){
+      b.addEventListener('click',closeAll);
+    });
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+
+  /* 需求按钮绑定 */
+  var shareHero=document.getElementById('shareHero');
+  if(shareHero)shareHero.addEventListener('click',function(){openModal('shareModal');});
+  var submitBtn=document.getElementById('submitBtn');
+  if(submitBtn)submitBtn.addEventListener('click',function(){openModal('submitModal');});
+  var submitCta=document.getElementById('submitCta');
+  if(submitCta)submitCta.addEventListener('click',function(){openModal('submitModal');});
+  var feedbackBtn=document.getElementById('feedbackBtn');
+  if(feedbackBtn)feedbackBtn.addEventListener('click',function(){openModal('feedbackModal');});
+  var joinComment=document.getElementById('joinComment');
+  if(joinComment)joinComment.addEventListener('click',function(){openModal('commentModal');});
+
+  /* 分享项 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-share]'),function(b){
+    b.addEventListener('click',function(){
+      toast('已唤起'+b.getAttribute('data-share')+'分享');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink=document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click',function(){
+      var input=document.getElementById('shareLink');
+      var val=input?input.value:'';
+      function fallback(){
+        if(input){input.select();try{document.execCommand('copy');toast('链接已复制');}catch(e){toast('请手动复制链接');}}
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(val).then(function(){toast('链接已复制');},fallback);
+      }else{fallback();}
+    });
+  }
+
+  /* 投稿提交 */
+  var submitSend=document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click',function(){
+      var t=document.getElementById('sbTitle').value.trim();
+      if(!t){toast('请先填写作品标题');return;}
+      closeAll();
+      toast('报名已提交，编辑将在 3 个工作日内联系你');
+      document.getElementById('sbTitle').value='';
+      document.getElementById('sbDesc').value='';
+      document.getElementById('sbContact').value='';
+    });
+  }
+  /* 评价提交 */
+  var cmSend=document.getElementById('cmSend');
+  if(cmSend){
+    cmSend.addEventListener('click',function(){
+      var v=document.getElementById('cmText').value.trim();
+      if(!v){toast('写点内容再发布吧');return;}
+      closeAll();
+      toast('评价已发布，感谢你的真实反馈');
+      document.getElementById('cmText').value='';
+    });
+  }
+  /* 反馈提交 */
+  var fbSend=document.getElementById('fbSend');
+  if(fbSend){
+    fbSend.addEventListener('click',function(){
+      var v=document.getElementById('fbText').value.trim();
+      if(!v){toast('请先填写反馈内容');return;}
+      closeAll();
+      toast('反馈已收到，我们会认真处理');
+      document.getElementById('fbText').value='';
+    });
+  }
+
+  /* 回到顶部 */
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){backtop.classList.add('show');}else{backtop.classList.remove('show');}
+  },{passive:true});
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 数字滚动（首屏数据） */
+  var stats=document.querySelectorAll('.hero-stats .st b');
+  var statTexts=[];
+  Array.prototype.forEach.call(stats,function(el){statTexts.push(el.textContent);});
+  var done=false;
+  function runStats(){
+    if(done)return;done=true;
+    Array.prototype.forEach.call(stats,function(el,i){
+      var raw=statTexts[i];
+      var num=parseFloat(raw.replace(/[^0-9.]/g,''));
+      if(isNaN(num))return;
+      var suffix=raw.replace(/[0-9.,]/g,'');
+      var decimal=(raw.indexOf('.')>-1)?1:0;
+      var start=null;
+      function step(ts){
+        if(!start)start=ts;
+        var p=Math.min((ts-start)/900,1);
+        var val=num*(1-Math.pow(1-p,3));
+        var shown=decimal?val.toFixed(1):Math.round(val);
+        el.textContent=shown+suffix;
+        if(p<1)requestAnimationFrame(step);
+        else el.textContent=raw;
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting)runStats();});
+    },{threshold:.4});
+    var hs=document.querySelector('.hero-stats');
+    if(hs)io.observe(hs);
+  }else{runStats();}
+
+  /* 导航平滑滚动由 CSS 处理；这里补充 hash 偏移兜底 */
+  Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"]'),function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href');
+      if(id.length<2)return;
+      var target=document.querySelector(id);
+      if(!target)return;
+      e.preventDefault();
+      var top=target.getBoundingClientRect().top+window.scrollY-(56+52);
+      window.scrollTo({top:top,behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+            </html>
